@@ -1,0 +1,93 @@
+{
+  "test_loss": 0.27759895396232603,
+  "test_accuracy": 0.9015,
+  "macro_f1": 0.9012104898990738,
+  "best_epoch": 10,
+  "train_size": 54000,
+  "validation_size": 6000,
+  "test_size": 10000,
+  "per_class": [
+    {
+      "name": "Футболка",
+      "precision": 0.860488798370672,
+      "recall": 0.845,
+      "f1": 0.8526740665993945,
+      "support": 1000
+    },
+    {
+      "name": "Брюки",
+      "precision": 0.9849397590361446,
+      "recall": 0.981,
+      "f1": 0.9829659318637274,
+      "support": 1000
+    },
+    {
+      "name": "Свитер",
+      "precision": 0.8450980392156863,
+      "recall": 0.862,
+      "f1": 0.8534653465346534,
+      "support": 1000
+    },
+    {
+      "name": "Платье",
+      "precision": 0.8968565815324165,
+      "recall": 0.913,
+      "f1": 0.9048562933597621,
+      "support": 1000
+    },
+    {
+      "name": "Пальто",
+      "precision": 0.8285714285714286,
+      "recall": 0.841,
+      "f1": 0.8347394540942928,
+      "support": 1000
+    },
+    {
+      "name": "Сандалии",
+      "precision": 0.9761194029850746,
+      "recall": 0.981,
+      "f1": 0.9785536159600997,
+      "support": 1000
+    },
+    {
+      "name": "Рубашка",
+      "precision": 0.7356919875130072,
+      "recall": 0.707,
+      "f1": 0.7210606833248342,
+      "support": 1000
+    },
+    {
+      "name": "Кроссовки",
+      "precision": 0.9169000933706816,
+      "recall": 0.982,
+      "f1": 0.9483341380975374,
+      "support": 1000
+    },
+    {
+      "name": "Сумка",
+      "precision": 0.98001998001998,
+      "recall": 0.981,
+      "f1": 0.9805097451274362,
+      "support": 1000
+    },
+    {
+      "name": "Ботинки",
+      "precision": 0.9903329752953813,
+      "recall": 0.922,
+      "f1": 0.9549456240290004,
+      "support": 1000
+    }
+  ],
+  "config": {
+    "data_dir": "data/fashion-mnist",
+    "output_dir": "outputs/augmented",
+    "epochs": 10,
+    "batch_size": 128,
+    "lr": 0.001,
+    "seed": 42,
+    "threads": 4,
+    "device": "auto",
+    "augment": true
+  },
+  "torch_version": "2.10.0+cpu"
+}

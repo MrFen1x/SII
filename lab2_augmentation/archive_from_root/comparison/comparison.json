@@ -1,0 +1,190 @@
+{
+  "baseline": {
+    "test_loss": 0.23811192831993103,
+    "test_accuracy": 0.9107,
+    "macro_f1": 0.9110155458755275,
+    "best_epoch": 10,
+    "train_size": 54000,
+    "validation_size": 6000,
+    "test_size": 10000,
+    "per_class": [
+      {
+        "name": "Футболка",
+        "precision": 0.8766980146290491,
+        "recall": 0.839,
+        "f1": 0.85743484925907,
+        "support": 1000
+      },
+      {
+        "name": "Брюки",
+        "precision": 0.9899497487437185,
+        "recall": 0.985,
+        "f1": 0.9874686716791979,
+        "support": 1000
+      },
+      {
+        "name": "Свитер",
+        "precision": 0.85546875,
+        "recall": 0.876,
+        "f1": 0.8656126482213439,
+        "support": 1000
+      },
+      {
+        "name": "Платье",
+        "precision": 0.9118236472945892,
+        "recall": 0.91,
+        "f1": 0.9109109109109109,
+        "support": 1000
+      },
+      {
+        "name": "Пальто",
+        "precision": 0.8764519535374868,
+        "recall": 0.83,
+        "f1": 0.8525937339496662,
+        "support": 1000
+      },
+      {
+        "name": "Сандалии",
+        "precision": 0.9898887765419616,
+        "recall": 0.979,
+        "f1": 0.9844142785319256,
+        "support": 1000
+      },
+      {
+        "name": "Рубашка",
+        "precision": 0.7298311444652908,
+        "recall": 0.778,
+        "f1": 0.7531461761858665,
+        "support": 1000
+      },
+      {
+        "name": "Кроссовки",
+        "precision": 0.9227906976744186,
+        "recall": 0.992,
+        "f1": 0.9561445783132528,
+        "support": 1000
+      },
+      {
+        "name": "Сумка",
+        "precision": 0.9781529294935452,
+        "recall": 0.985,
+        "f1": 0.981564524165421,
+        "support": 1000
+      },
+      {
+        "name": "Ботинки",
+        "precision": 0.9904458598726115,
+        "recall": 0.933,
+        "f1": 0.9608650875386201,
+        "support": 1000
+      }
+    ],
+    "config": {
+      "data_dir": "data/fashion-mnist",
+      "output_dir": "outputs/baseline",
+      "epochs": 10,
+      "batch_size": 128,
+      "lr": 0.001,
+      "seed": 42,
+      "threads": 4,
+      "device": "auto",
+      "augment": false
+    },
+    "torch_version": "2.10.0+cpu"
+  },
+  "augmented": {
+    "test_loss": 0.2582750032186508,
+    "test_accuracy": 0.9061,
+    "macro_f1": 0.9061787121275143,
+    "best_epoch": 10,
+    "train_size": 54000,
+    "validation_size": 6000,
+    "test_size": 10000,
+    "per_class": [
+      {
+        "name": "Футболка",
+        "precision": 0.8629441624365483,
+        "recall": 0.85,
+        "f1": 0.8564231738035265,
+        "support": 1000
+      },
+      {
+        "name": "Брюки",
+        "precision": 0.9800598205383848,
+        "recall": 0.983,
+        "f1": 0.981527708437344,
+        "support": 1000
+      },
+      {
+        "name": "Свитер",
+        "precision": 0.84765625,
+        "recall": 0.868,
+        "f1": 0.857707509881423,
+        "support": 1000
+      },
+      {
+        "name": "Платье",
+        "precision": 0.8942687747035574,
+        "recall": 0.905,
+        "f1": 0.8996023856858847,
+        "support": 1000
+      },
+      {
+        "name": "Пальто",
+        "precision": 0.8739224137931034,
+        "recall": 0.811,
+        "f1": 0.8412863070539419,
+        "support": 1000
+      },
+      {
+        "name": "Сандалии",
+        "precision": 0.9771371769383698,
+        "recall": 0.983,
+        "f1": 0.9800598205383848,
+        "support": 1000
+      },
+      {
+        "name": "Рубашка",
+        "precision": 0.7254335260115607,
+        "recall": 0.753,
+        "f1": 0.7389597644749754,
+        "support": 1000
+      },
+      {
+        "name": "Кроссовки",
+        "precision": 0.9394230769230769,
+        "recall": 0.977,
+        "f1": 0.957843137254902,
+        "support": 1000
+      },
+      {
+        "name": "Сумка",
+        "precision": 0.9820179820179821,
+        "recall": 0.983,
+        "f1": 0.9825087456271864,
+        "support": 1000
+      },
+      {
+        "name": "Ботинки",
+        "precision": 0.9844236760124611,
+        "recall": 0.948,
+        "f1": 0.9658685685175751,
+        "support": 1000
+      }
+    ],
+    "config": {
+      "data_dir": "data/fashion-mnist",
+      "output_dir": "outputs/augmented_mild",
+      "epochs": 10,
+      "batch_size": 128,
+      "lr": 0.001,
+      "seed": 42,
+      "threads": 4,
+      "device": "auto",
+      "augment": true,
+      "augmentation_strength": 0.4
+    },
+    "torch_version": "2.10.0+cpu"
+  },
+  "accuracy_change_percentage_points": -0.45999999999999375
+}
